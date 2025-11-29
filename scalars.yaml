@@ -1,0 +1,66 @@
+
+employee:
+  first_name: Duke # String
+  last_name: Lester # String
+  age: 30 # int
+  occupation: Software Engineer # String
+  gender: male # String
+  is_kenyan: true # Boolean value
+  is_available: yes
+  is_here: 1
+  salary: null # null value
+  color: 0x12d6 # Hexadecimal
+  mac: 0o24432 # Octal number
+  hair_count: .inf # Positive Infinity  => float values
+  hair_count2: -.Inf # Negative Infinity => float values
+  weight: 73.7
+  non_value:
+
+
+  engineer:
+    name: 'Duke Lester'
+    skills: "Python \nSQL \nMongoDB \nDjango \nYaml"
+    message: "Duke's Experience is great"
+    message2: 'welcome to stage, and say hello'
+    language: English
+
+
+  documentations: |
+    Example 2.3 Mapping Scalars to Sequences (ball clubs in each league)
+    Example 2.4 Sequence of Mappings (players’ statistics)
+    Example 2.2 Mapping Scalars to Scalars (player statistics)
+
+  # Folded block
+  documentation: > 
+    Example 2.3 Mapping Scalars to Sequences (ball clubs in each league)
+    Example 2.4 Sequence of Mappings (players’ statistics)
+    Example 2.2 Mapping Scalars to Scalars (player statistics)
+
+
+  documentations2: |-
+    Example 2.3 Mapping Scalars to Sequences (ball clubs in each league)
+    Example 2.4 Sequence of Mappings (players’ statistics)
+    Example 2.2 Mapping Scalars to Scalars (player statistics)
+
+  # Folded block
+  documentation2: >-
+    Example 2.3 Mapping Scalars to Sequences (ball clubs in each league)
+    Example 2.4 Sequence of Mappings (players’ statistics)
+    Example 2.2 Mapping Scalars to Scalars (player statistics)
+
+  documentations3: |+
+    Example 2.3 Mapping Scalars to Sequences (ball clubs in each league)
+    Example 2.4 Sequence of Mappings (players’ statistics)
+    Example 2.2 Mapping Scalars to Scalars (player statistics)
+
+  # Folded block
+  documentation4: >+
+    Example 2.3 Mapping Scalars to Sequences (ball clubs in each league)
+    Example 2.4 Sequence of Mappings (players’ statistics)
+    Example 2.2 Mapping Scalars to Scalars (player statistics)
+
+
+  my_current_time: 2025-11-29T11:12:35Z
+  today_date: 2025-11-29
+
+  location2: !!str Juja South

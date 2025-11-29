@@ -1,0 +1,19 @@
+person:
+  name: Duke Lester
+  location: "Nairobi Kenya"
+  age: 35
+  gender: M
+  is_student: false
+
+  hobbies:
+    - reading
+    - playing soccer
+    - computer programming
+    - cooking
+
+  address:
+    street: 123 Juja South
+    city: Nairobi
+    postal_addresses:
+      - 62000-00200
+      - 123456-00100

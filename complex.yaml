@@ -1,0 +1,48 @@
+# Lists and dictionaries - sequences and mappings
+school:
+  students:
+    - name: Jane Limop
+      age: 19
+      location: USA
+      subjects:
+        - English
+        - Germany
+        - Polish
+
+    - name: Tomas Kimbony
+      age: 20
+      location: west virginia
+      subjects:
+        - Maths
+        - Physics
+        - Computer Science
+        - Chemistry
+
+  departments:
+    computer:
+      - Davis
+      - Mark
+      - Jane
+    
+    training:
+      - Livo
+      - moy
+      - monica
+    
+    marketing:
+      - Tereny
+      - Jemima
+      - Misot
+
+  marks: !!set
+    ? marks:
+      - 45
+      - 56
+      - 67
+      - 45
+
+---
+|
+  \//||\/||
+  // ||  ||__
+

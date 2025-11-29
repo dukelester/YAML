@@ -1,0 +1,57 @@
+{
+  "weekPlan": {
+    "days": [
+      {
+        "weekday": null,
+        "wakeUp": "06:00 AM",
+        "activities": [
+          "workout",
+          "work",
+          "play soccer",
+          "sleep"
+        ],
+        "sleepTime": "22:00 PM"
+      },
+      {
+        "weekend": null,
+        "wakeUp": "09:00 AM",
+        "activities": [
+          "workout",
+          "movies",
+          "game",
+          "sleep"
+        ],
+        "sleepTime": "01:00 AM"
+      }
+    ]
+  },
+  "schedules": {
+    "days": {
+      "weekdays": [
+        {
+          "Monday": null
+        },
+        {
+          "Tuesday": null
+        },
+        {
+          "Wednesday": null
+        },
+        {
+          "Thursday": null
+        },
+        {
+          "Friday": null
+        }
+      ],
+      "weekend": [
+        {
+          "Saturday": null
+        },
+        {
+          "Sunday": null
+        }
+      ]
+    }
+  }
+}

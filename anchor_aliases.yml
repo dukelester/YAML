@@ -1,0 +1,30 @@
+weekPlan:
+  days:
+    - weekday: &working
+      wakeUp: "06:00 AM"
+      activities:
+        - workout
+        - work
+        - play soccer
+        - sleep
+      sleepTime: '22:00 PM'
+    - weekend: &holiday
+      wakeUp: "09:00 AM"
+      activities:
+        - workout
+        - movies
+        - game
+        - sleep
+      sleepTime: '01:00 AM'
+
+schedules:
+  days:
+    weekdays:
+      - Monday: *working
+      - Tuesday: *working
+      - Wednesday: *working
+      - Thursday: *working
+      - Friday: *working
+    weekend:
+      - Saturday: *holiday
+      - Sunday: *holiday
